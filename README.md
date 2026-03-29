@@ -1,5 +1,5 @@
 # Data-Projects
-Portfolio of completed projects I worked on while attending the PROGRAM NAME TripleTen Bootcamp.
+Portfolio of completed projects I worked on.
 
 | Project number | Title | Description |
 | :-----------: | ----------- |----------- |
